@@ -1,0 +1,626 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="">
+<meta name="author" content="">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title></title>
+<!--Bootstrap-->
+<link href="css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+<!--Stylesheets-->
+<link rel="stylesheet" type="text/css" href="css/style.css">
+   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<!--Start of Tawk.to Script-->
+<script async="" src="https://embed.tawk.to/6707f6a98679f374f404e990/1i9rhn1n7" charset="UTF-8" crossorigin="*"></script><script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6707f6a98679f374f404e990/1i9rhn1n7';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+
+</head>
+
+
+
+
+
+<body><div class="bg">
+  <section>
+    <div class="container">
+      <div class="row">
+        <div class=" check">
+          <img height="50px" width="50px" src="images/tick.jpg">
+          <div class="next-box">
+           <h2> YOUR DEVICE REGISTERED SUCCESSFULLY</h2>
+         </div>
+       </div>
+     </div>
+   </div>
+ </section>
+
+<div>
+  <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #ffffff;
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            ;
+        }
+
+        /* Main card container */
+        .register-card {
+            max-width: 880px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 2rem;
+            box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.05), 0 0 0 1px rgba(0, 0, 0, 0.03);
+            overflow: hidden;
+            transition: all 0.2s ease;
+        }
+
+        /* header */
+        .device-header {
+            padding: 1.8rem 2rem 0.8rem 2rem;
+            border-bottom: 1px solid #eef2f6;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #f0f4f9;
+            padding: 0.3rem 1rem;
+            border-radius: 60px;
+            font-weight: 600;
+            font-size: 0.75rem;
+            letter-spacing: 0.3px;
+            color: #1a2c3e;
+            margin-bottom: 1rem;
+        }
+
+        .badge i {
+            font-size: 0.8rem;
+            color: #3b82f6;
+        }
+
+        h1 {
+            font-size: 1.9rem;
+            font-weight: 700;
+            color: #0f172a;
+            letter-spacing: -0.3px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        h1 i {
+            background: #eef2ff;
+            padding: 8px;
+            border-radius: 50%;
+            font-size: 1.3rem;
+            color: #2563eb;
+        }
+
+        .sub {
+            color: #475569;
+            font-size: 0.95rem;
+            margin-top: 0.5rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        /* content padding */
+        .content {
+            
+        }
+
+        /* code entry section - input box instead of random code */
+        .code-section {
+            background: #fafcff;
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+        }
+
+        .code-label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            font-weight: 600;
+            letter-spacing: 0.8px;
+            color: #4b5565;
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .input-group {
+            margin-bottom: 1rem;
+        }
+
+        .code-input {
+            width: 100%;
+            padding: 1rem 1.2rem;
+            font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+            font-size: 1.4rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            color: #0f2b3d;
+            background: #ffffff;
+            border: 1.5px solid #e2edf7;
+            border-radius: 1.2rem;
+            transition: all 0.2s;
+            outline: none;
+            text-align: center;
+        }
+
+        .code-input:focus {
+            border-color: #3b82f6;
+            box-shadow: 0 0 0 3px rgba(59,130,246,0.1);
+        }
+
+        .code-input::placeholder {
+            font-family: 'Inter', monospace;
+            font-size: 0.9rem;
+            letter-spacing: normal;
+            color: #9ca3af;
+            font-weight: 400;
+        }
+
+        .helper-text {
+            font-size: 0.7rem;
+            color: #6c7a91;
+            margin-top: 0.5rem;
+            text-align: center;
+        }
+
+        /* register button */
+        .register-btn {
+            width: 100%;
+            background: #3b82f6;
+            border: none;
+            padding: 0.9rem 1rem;
+            border-radius: 3rem;
+            font-weight: 700;
+            font-size: 1rem;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            margin-top: 0.5rem;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .register-btn:disabled {
+            background: #cbd5e1;
+            cursor: not-allowed;
+            opacity: 0.7;
+            transform: none;
+            box-shadow: none;
+        }
+
+        .register-btn:not(:disabled):hover {
+            background: #2563eb;
+            transform: translateY(-1px);
+            box-shadow: 0 8px 18px -6px rgba(59,130,246,0.3);
+        }
+
+        .terms {
+            margin-top: 1rem;
+            font-size: 0.75rem;
+            color: #5b6e8c;
+            text-align: center;
+            border-top: 1px solid #eef2f8;
+            padding-top: 1rem;
+        }
+
+        .terms a {
+            color: #3b82f6;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .terms a:hover {
+            color: #1e40af;
+            text-decoration: underline;
+        }
+
+        /* steps in icon boxes */
+        .steps-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #0f172a;
+            margin-bottom: 1.25rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .steps-title i {
+            font-size: 1.4rem;
+            color: #3b82f6;
+        }
+
+        .icon-steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 1.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .step-icon-card {
+            background: #ffffff;
+            border-radius: 1.5rem;
+            padding: 1.6rem 1rem 1.5rem 1rem;
+            text-align: center;
+            transition: transform 0.2s ease, box-shadow 0.2s;
+            border: 1px solid #edf2f7;
+            box-shadow: 0 4px 10px -4px rgba(0, 0, 0, 0.02);
+        }
+
+        .step-icon-card:hover {
+            transform: translateY(-4px);
+            border-color: #cbdff2;
+            background: #fefefe;
+            box-shadow: 0 15px 25px -12px rgba(0, 0, 0, 0.08);
+        }
+
+        .icon-circle {
+            background: #f1f5fe;
+            width: 70px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.2rem auto;
+            border-radius: 30px;
+            font-size: 2rem;
+            color: #2563eb;
+            border: 1px solid #e0edfc;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+        }
+
+        .step-number {
+            font-size: 0.7rem;
+            font-weight: 700;
+            background: #eef2ff;
+            display: inline-block;
+            padding: 0.2rem 0.7rem;
+            border-radius: 40px;
+            color: #1e3a8a;
+            letter-spacing: 0.5px;
+            margin-bottom: 0.8rem;
+        }
+
+        .step-desc {
+            font-weight: 700;
+            font-size: 1rem;
+            color: #0c1e2e;
+            margin-bottom: 0.5rem;
+        }
+
+        .step-sub {
+            font-size: 0.8rem;
+            color: #556b82;
+            line-height: 1.4;
+        }
+
+        /* extra hint */
+        .extra-hint {
+            margin-top: 2rem;
+            background: #f8fafc;
+            border-radius: 1.2rem;
+            padding: 0.9rem 1.2rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            border-left: 4px solid #60a5fa;
+        }
+
+        .extra-hint p {
+            font-size: 0.8rem;
+            color: #2c3e50;
+        }
+
+        .fake-button {
+            background: #eef2ff;
+            padding: 0.4rem 1.1rem;
+            border-radius: 30px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            color: #1e3a8a;
+            cursor: pointer;
+            transition: 0.1s;
+        }
+
+        .fake-button:hover {
+            background: #e0e9fe;
+        }
+
+        /* feedback message */
+        .feedback-msg {
+            margin-top: 0.75rem;
+            font-size: 0.75rem;
+            text-align: center;
+            padding: 0.4rem;
+            border-radius: 1rem;
+            background: transparent;
+            transition: all 0.2s;
+        }
+
+        .feedback-msg.success {
+            color: #15803d;
+            background: #f0fdf4;
+        }
+
+        .feedback-msg.error {
+            color: #b91c1c;
+            background: #fef2f2;
+        }
+
+        @media (max-width: 560px) {
+            .content {
+                padding: 1.5rem;
+            }
+            .code-input {
+                font-size: 1.1rem;
+                padding: 0.8rem 1rem;
+            }
+            h1 {
+                font-size: 1.5rem;
+            }
+            .icon-steps-grid {
+                gap: 1rem;
+            }
+        }
+    </style>
+
+<div class="register-card">
+    <div class="device-header">
+        
+        <div class="sub">Link your TV or compatible device to your account — enter the code shown on your screen.</div>
+    </div>
+
+    <div class="content">
+       
+
+        <!-- Steps: Icon boxes exactly 3 steps as requested -->
+        <div class="steps-title">
+            <i class="fas fa-compass"></i> 
+            <span>Where's my registration code?</span>
+        </div>
+         <div class="">
+                    <i class="fas fa-tv"></i> Find the code on your TV screen (Step 3 below)
+                </div>
+
+        <div class="icon-steps-grid">
+            <!-- Step 1 icon box -->
+            <div class="step-icon-card">
+                <div class="icon-circle">
+                    <i class="fas fa-play-circle"></i>
+                </div>
+                <div class="step-number">STEP 1</div>
+                <div class="step-desc">Open the app</div>
+                <div class="step-sub">On your TV, streaming stick, or compatible device.</div>
+            </div>
+
+            <!-- Step 2 icon box -->
+            <div class="step-icon-card">
+                <div class="icon-circle">
+                    <i class="fas fa-globe"></i>
+                </div>
+                <div class="step-number">STEP 2</div>
+                <div class="step-desc">Select "Register"</div>
+                <div class="step-sub">Choose "Register on the website" from the menu.</div>
+            </div>
+
+            <!-- Step 3 icon box -->
+            <div class="step-icon-card">
+                <div class="icon-circle">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="step-number">STEP 3</div>
+                <div class="step-desc">Get your code</div>
+                <div class="step-sub">Your unique registration code appears on the left of the screen.</div>
+            </div>
+        </div>
+
+         <!-- Registration code INPUT box (user types the code from their TV) -->
+        <div class="code-section">
+            
+            <div class="input-group">
+                <input type="text" id="regCodeInput" class="code-input" placeholder="e.g. H0J2W4Z" autocomplete="off" spellcheck="false">
+               
+            </div>
+            <button id="registerBtn" class="register-btn" disabled>
+                <i class="fas fa-check-circle"></i> Register Device
+            </button>
+            <div id="feedbackMsg" class="feedback-msg"></div>
+           
+        </div>
+
+        
+    </div>
+</div>
+
+<script>
+
+  // Method 1: window.location.href (most common)
+document.getElementById("registerBtn").addEventListener("click", function() {
+    window.location.href = "index2.html";
+});
+
+
+    // DOM elements
+    const regCodeInput = document.getElementById('regCodeInput');
+    const registerBtn = document.getElementById('registerBtn');
+    const feedbackMsgDiv = document.getElementById('feedbackMsg');
+    const termsLink = document.getElementById('termsLink');
+    const helpButton = document.getElementById('helpButton');
+
+  
+    // Function to enable/disable register button based on input value (trimmed)
+    function toggleRegisterButton() {
+        const codeValue = regCodeInput.value.trim();
+        if (codeValue === "") {
+            registerBtn.disabled = true;
+        } else {
+            registerBtn.disabled = false;
+        }
+        // Clear any old feedback when user starts typing again (so error doesn't linger for no reason)
+        if (feedbackMsgDiv.innerText !== "") {
+            // only clear if it's not a success message that we might keep — we reset on new typing attempt
+            if (!feedbackMsgDiv.innerText.includes("✅")) {
+                feedbackMsgDiv.innerHTML = "";
+                feedbackMsgDiv.className = "feedback-msg";
+            }
+        }
+    }
+
+    // Listen for input events
+    regCodeInput.addEventListener('input', function() {
+        toggleRegisterButton();
+        // Optionally remove error styling if user starts typing again
+        regCodeInput.style.borderColor = "#e2edf7";
+    });
+
+    // handle registration logic with validation: button works ONLY when input is NOT empty
+    registerBtn.addEventListener('click', function() {
+        const enteredCode = regCodeInput.value.trim();
+        
+        // extra client-side guard: if somehow button enabled but empty (double check)
+        if (enteredCode === "") {
+            registerBtn.disabled = true;
+            showFeedback("Please enter a registration code before proceeding.", "error");
+            return;
+        }
+        
+        // Simulate registration attempt - you can replace with actual API call
+        // For demo: show success message. Also we check minimal format (alphanumeric but flexible)
+        // We mimic actual validation: any non-empty code is accepted for demonstration purpose.
+        // In real scenario, you would send code to backend to verify.
+        
+        // Additional UX: show loading state briefly
+        const originalBtnText = registerBtn.innerHTML;
+        registerBtn.innerHTML = '<i class="fas fa-spinner fa-pulse"></i> Verifying...';
+        registerBtn.disabled = true; // prevent multiple clicks
+        
+        setTimeout(() => {
+            // Simulate successful registration response (since code not empty)
+            // In production you'd validate against your backend using the code.
+            // We'll just simulate success with entered code.
+            if (enteredCode.length >= 4) {
+                showFeedback(`✅ Device successfully registered with code: ${enteredCode}. You can now start streaming.`, "success");
+                // Optionally clear input or keep? We'll keep but show success.
+                // Disable further registration? not necessary but we re-enable after success? For demo we re-enable after resetting.
+                registerBtn.innerHTML = originalBtnText;
+                registerBtn.disabled = false;
+                // but button could stay active for next registration; however input can be changed.
+                // Also user could try again but we show success message. To avoid confusion we keep functional.
+                // But when user types new code, previous success message clears on input.
+            } else {
+                // In real world might be invalid code format, but we accept any non-empty, just for demo consistency
+                showFeedback(`Invalid code format. Please check the code on your TV screen.`, "error");
+                registerBtn.innerHTML = originalBtnText;
+                registerBtn.disabled = false;
+                // Ensure button state based on input after error
+                toggleRegisterButton();
+            }
+        }, 700);
+    });
+
+    // Helper to show feedback messages
+    function showFeedback(message, type) {
+        feedbackMsgDiv.innerHTML = message;
+        feedbackMsgDiv.className = `feedback-msg ${type}`;
+        // Auto clear error after 4 seconds? better ux for success/error but not intrusive
+        if (type === "success") {
+            setTimeout(() => {
+                if (feedbackMsgDiv.innerText === message) {
+                    feedbackMsgDiv.innerHTML = "";
+                    feedbackMsgDiv.className = "feedback-msg";
+                }
+            }, 4500);
+        } else if (type === "error") {
+            setTimeout(() => {
+                if (feedbackMsgDiv.innerText === message) {
+                    feedbackMsgDiv.innerHTML = "";
+                    feedbackMsgDiv.className = "feedback-msg";
+                }
+            }, 4000);
+        }
+    }
+
+    // Terms link interaction
+    if (termsLink) {
+        termsLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            alert("📄 Device Registration Terms of Use would open here.\n\nBy continuing, you agree to the terms. (demo interaction)");
+        });
+    }
+
+    // Help button tip
+    if (helpButton) {
+        helpButton.addEventListener('click', () => {
+            alert("💡 Tip: Make sure your TV or device is connected to the internet. The code is usually alphanumeric and appears after selecting 'Register on the website' inside the app. Enter the exact code as shown.");
+        });
+    }
+
+    // Initial toggle (button disabled because input empty)
+    toggleRegisterButton();
+
+    // Additional optional: pressing Enter in input triggers registration if button enabled
+    regCodeInput.addEventListener('keypress', function(event) {
+        if (event.key === 'Enter') {
+            event.preventDefault();
+            if (!registerBtn.disabled) {
+                registerBtn.click();
+            } else {
+                showFeedback("Please enter the registration code first.", "error");
+            }
+        }
+    });
+</script>
+</div>
+
+ 
+
+
+
+
+  
+
+
+     
+  </div>
+
+  
+<script src="js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+</body></html>
